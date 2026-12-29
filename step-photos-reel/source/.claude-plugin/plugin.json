@@ -1,0 +1,11 @@
+{
+  "name": "step-photos-reel",
+  "version": "1.0.0",
+  "description": "Turns one photo for each step into a RAW and AFTER EDIT reel. Good for recipes and DIY.",
+  "author": {
+    "name": "Neha Rajput (CoditByNeha)",
+    "url": "https://www.coditbyneha.com"
+  },
+  "homepage": "https://github.com/coditbyneha/claude-video-skills/tree/main/step-photos-reel",
+  "license": "MIT"
+}

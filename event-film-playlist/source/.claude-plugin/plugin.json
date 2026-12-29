@@ -1,0 +1,11 @@
+{
+  "name": "event-film-playlist",
+  "version": "1.0.0",
+  "description": "Turns a folder of event videos into one full film and a playlist of short parts.",
+  "author": {
+    "name": "Neha Rajput (CoditByNeha)",
+    "url": "https://www.coditbyneha.com"
+  },
+  "homepage": "https://github.com/coditbyneha/claude-video-skills/tree/main/event-film-playlist",
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "smart-video-editor-pro",
+  "version": "1.0.0",
+  "description": "Cuts, joins, crops, resizes or speeds up any video. You only say what to change.",
+  "author": {
+    "name": "Neha Rajput (CoditByNeha)",
+    "url": "https://www.coditbyneha.com"
+  },
+  "homepage": "https://github.com/coditbyneha/claude-video-skills/tree/main/smart-video-editor-pro",
+  "license": "MIT"
+}

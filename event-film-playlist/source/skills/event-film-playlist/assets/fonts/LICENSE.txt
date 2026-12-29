@@ -1,0 +1,7 @@
+Lato fonts: Copyright (c) 2010-2015, Lukasz Dziedzic (dziedzic@typoland.com), with Reserved Font Name Lato.
+Source: http://www.latofonts.com
+
+These font files are licensed under the SIL Open Font License, Version 1.1, and are included here unmodified.
+The full licence text is at https://openfontlicense.org. In short: the fonts may be used, copied, embedded and
+passed on with other software free of charge, but not sold on their own, and modified versions may not use the
+reserved name.

@@ -1,0 +1,11 @@
+{
+  "name": "token-saver",
+  "version": "1.0.0",
+  "description": "Claude does the same work with fewer steps and shorter answers. It works with any task.",
+  "author": {
+    "name": "Neha Rajput (CoditByNeha)",
+    "url": "https://www.coditbyneha.com"
+  },
+  "homepage": "https://github.com/coditbyneha/claude-video-skills/tree/main/token-saver",
+  "license": "MIT"
+}

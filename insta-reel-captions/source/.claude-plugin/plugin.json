@@ -1,0 +1,11 @@
+{
+  "name": "insta-reel-captions",
+  "version": "1.0.0",
+  "description": "Adds clean white captions to a video of you talking. Hindi words are written in English letters.",
+  "author": {
+    "name": "Neha Rajput (CoditByNeha)",
+    "url": "https://www.coditbyneha.com"
+  },
+  "homepage": "https://github.com/coditbyneha/claude-video-skills/tree/main/insta-reel-captions",
+  "license": "MIT"
+}

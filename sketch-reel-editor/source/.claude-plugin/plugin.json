@@ -1,0 +1,11 @@
+{
+  "name": "sketch-reel-editor",
+  "version": "1.0.0",
+  "description": "Turns your drawing clips and one song into a reel, with cuts on the beat.",
+  "author": {
+    "name": "Neha Rajput (CoditByNeha)",
+    "url": "https://www.coditbyneha.com"
+  },
+  "homepage": "https://github.com/coditbyneha/claude-video-skills/tree/main/sketch-reel-editor",
+  "license": "MIT"
+}

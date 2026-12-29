@@ -1,0 +1,11 @@
+{
+  "name": "raw-vs-edit-reel",
+  "version": "1.0.0",
+  "description": "Shows your raw photo or clip and the AI-edited clip side by side in one reel.",
+  "author": {
+    "name": "Neha Rajput (CoditByNeha)",
+    "url": "https://www.coditbyneha.com"
+  },
+  "homepage": "https://github.com/coditbyneha/claude-video-skills/tree/main/raw-vs-edit-reel",
+  "license": "MIT"
+}

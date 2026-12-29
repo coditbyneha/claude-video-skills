@@ -1,0 +1,11 @@
+{
+  "name": "event-video-studio",
+  "version": "1.0.0",
+  "description": "Edits one long event recording into highlights, a full video or one clip for each activity.",
+  "author": {
+    "name": "Neha Rajput (CoditByNeha)",
+    "url": "https://www.coditbyneha.com"
+  },
+  "homepage": "https://github.com/coditbyneha/claude-video-skills/tree/main/event-video-studio",
+  "license": "MIT"
+}
